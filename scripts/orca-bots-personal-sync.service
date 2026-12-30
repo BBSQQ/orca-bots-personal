@@ -5,6 +5,7 @@ Wants=network-online.target
 
 [Service]
 Type=oneshot
+Environment=ORCA_BOTS_ALERT_BOT=life-assistant
 ExecStart=/bin/bash /root/.local/share/orca-bots-personal/scripts/sync-bots.sh backup
 StandardOutput=append:/root/.local/share/logs/orca-bots-personal-sync.log
 StandardError=append:/root/.local/share/logs/orca-bots-personal-sync.log
