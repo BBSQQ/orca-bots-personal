@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily zero-token sync of personal Orca Bots to GitHub
+
+[Timer]
+OnCalendar=*-*-* 22:30:00
+Persistent=true
+Unit=orca-bots-personal-sync.service
+
+[Install]
+WantedBy=timers.target

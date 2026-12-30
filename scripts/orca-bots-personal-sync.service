@@ -1,0 +1,10 @@
+[Unit]
+Description=Sync personal Orca Bots and Automations to GitHub Private Repo
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/bash /root/.local/share/orca-bots-personal/scripts/sync-bots.sh backup
+StandardOutput=append:/root/.local/share/logs/orca-bots-personal-sync.log
+StandardError=append:/root/.local/share/logs/orca-bots-personal-sync.log

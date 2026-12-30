@@ -1,0 +1,24 @@
+# Orca auto-generated & machine-bound runtime files
+AGENTS.md
+CLAUDE.md
+bot.json
+.agents/
+.claude/
+
+# Secrets & credentials (never commit to GitHub)
+.env
+.env.*
+*secret*
+*token*
+*credential*
+*cookie*
+*.key
+*.pem
+*.p12
+
+# OS & tool caches
+.DS_Store
+__pycache__/
+*.pyc
+node_modules/
+logs/
