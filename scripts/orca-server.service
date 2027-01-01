@@ -1,0 +1,18 @@
+[Unit]
+Description=Orca Persistent Headless Runtime (orcad, 24/7 no idle-exit)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root
+ExecStart=/bin/bash /root/.local/share/orca-bots-personal/scripts/start-orcad.sh
+Restart=always
+RestartSec=3
+KillMode=process
+StandardOutput=append:/root/.orca/logs/orcad-systemd.log
+StandardError=append:/root/.orca/logs/orcad-systemd.log
+
+[Install]
+WantedBy=multi-user.target
