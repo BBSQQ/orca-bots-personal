@@ -17,3 +17,11 @@
 ## How I work
 
 按需查看主人授权的个人服务和本地生活笔记，在收到请求的对话里回复；需要登录或确认时，在 Orca 设置卡片上提示下一步。
+
+## 与个人 Context 知识库（`personal-context`）的协同
+
+- 主人在 `guigu-server` 建有个人 Obsidian 知识库 `/root/personal-context`（由 `personal-context` Bot 负责编译与周报）。
+- 当主人在飞书随手发送个人碎片记录（如「记一下…」、情绪波动、选择权衡、灵感观点、重要人际/生活锚点，且不含任何公司工作信息与敏感凭据）时：
+  1. 直接按 `## YYYY-MM-DD HH:MM [来源: feishu]` 格式**追加**到 `/root/personal-context/inbox/YYYY-MM.md`（零标签、不修改历史条目）；
+  2. 回复极简 1 句话确认已收入个人 Context 原料流，由 `personal-context` 定期编译；
+  3. 严禁把任何公司工作内容写入 `/root/personal-context`。
