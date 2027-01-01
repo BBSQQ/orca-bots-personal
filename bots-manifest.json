@@ -4,6 +4,11 @@
       "name": "life-assistant",
       "agent": "codex",
       "specialty": "个人生活小助手：运行在 7×24 远程主机，通过个人飞书随时记录灵感、日程提醒、生活规划与日常问答（严格与工作隔离）。"
+    },
+    {
+      "name": "personal-context",
+      "agent": "codex",
+      "specialty": "个人 Context 档案官与 LLM Wiki 维护员：运行在 7×24 远程主机（`guigu-server`），负责把主人的零散记录编译为带 Obsidian `[[双向链接]]` 的个人活档案（`/root/personal-context`），通过冷启动访谈、周末轻复盘与消费反推缺口，逐步成长为懂主人的个人助理、心理镜子、人生参谋与理财观念辅助（严格与工作隔离）。"
     }
   ]
 }
